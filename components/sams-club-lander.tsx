@@ -1,9 +1,8 @@
 "use client"
 
 import { useState } from "react"
-import Image from "next/image"
 
-const AFFILIATE_LINK = "https://trksy.org/aff_c?offer_id=4592&aff_id=26188"
+const AFFILIATE_LINK = "https://linkthem.net/aff_c?offer_id=4258&aff_id=26188"
 
 const BLUE = "#0067A0"
 const BLUE_DEEP = "#00385C"
@@ -36,8 +35,8 @@ const STEPS = [
 
 const CATEGORIES = [
   {
-    t: "Bulk Groceries",
-    d: "Bulk pantry packs, snack boxes, and beverage cases.",
+    t: "Bulk Groceries & Household",
+    d: "Pantry packs, snack boxes, paper goods, and cleaning supplies.",
     icon: "M4 6h2l2.4 10.5a1 1 0 001 .8h8.6a1 1 0 001-.8L21 9H7 M9 21a1 1 0 100-2 1 1 0 000 2z M17 21a1 1 0 100-2 1 1 0 000 2z",
   },
   {
@@ -51,9 +50,9 @@ const CATEGORIES = [
     icon: "M4 11l8-7 8 7 M6 9.5V20h12V9.5",
   },
   {
-    t: "Household in Bulk",
-    d: "Paper goods, laundry packs, and cleaning supplies.",
-    icon: "M5 8h14a1 1 0 011 1v11a1 1 0 01-1 1H5a1 1 0 01-1-1V9a1 1 0 011-1z M4 13h16 M10 16h4 M9 8V6a3 3 0 016 0v2",
+    t: "Gas, Tires & Auto Care",
+    d: "Member-priced fuel, tire installs, batteries, and auto essentials.",
+    icon: "M5.4 20.6V5.2a2 2 0 012-2h5.6a2 2 0 012 2v15.4 M3.6 20.6h13.2 M8 7h4.4v3.2H8z M8 13.6h4.4 M15 10.4h2.4a2 2 0 012 2v4.8a1.6 1.6 0 003.2 0v-6.4",
   },
 ]
 
@@ -73,9 +72,9 @@ const FAQS = [
 ]
 
 const AVATARS = [
-  { src: "/avatars/avatar-1.png", alt: "Member with blonde hair in a grey sweater" },
-  { src: "/avatars/avatar-2.png", alt: "Member with auburn hair in an olive shirt" },
-  { src: "/avatars/avatar-3.png", alt: "Member with dark hair in a white t-shirt" },
+  { src: "/avatars/samsclub-member-1.webp", alt: "Smiling woman in her thirties wearing a denim shirt" },
+  { src: "/avatars/samsclub-member-2.webp", alt: "Man in his forties wearing a navy pullover" },
+  { src: "/avatars/samsclub-member-3.webp", alt: "Woman in her fifties with gray-streaked hair wearing a cardigan" },
 ]
 
 function Icon({ d, className = "w-6 h-6", color = BLUE }: { d: string; className?: string; color?: string }) {
@@ -272,26 +271,32 @@ export default function SamsClubRewardLander() {
               <span className="w-2 h-2 rounded-full bg-green-400 pulse-dot" />
               Applications Open
             </span>
-            <h1 className="mt-6 font-black tracking-tight leading-[1.06] text-[clamp(1.75rem,8.4vw,2.4rem)] sm:text-5xl md:text-6xl lg:text-7xl text-balance">
+            <h1 className="mt-6 font-black tracking-tight leading-[1.06] text-[1.7rem] min-[344px]:text-[1.88rem] min-[376px]:text-[2.07rem] min-[408px]:text-[2.25rem] min-[440px]:text-[2.44rem] min-[472px]:text-[2.62rem] min-[504px]:text-[2.81rem] min-[536px]:text-[2.99rem] min-[568px]:text-[3.17rem] min-[600px]:text-[3.36rem] min-[632px]:text-[3.54rem] min-[664px]:text-[3.73rem] min-[696px]:text-[3.91rem] min-[728px]:text-[4.15rem] text-balance">
               {"The Sam's Club Discounts They Don't Advertise"}
             </h1>
             <p className="mt-6 text-lg md:text-xl text-white/85 max-w-xl mx-auto leading-relaxed text-pretty">
-              Discover how members are unlocking hidden discount codes on bulk essentials, electronics, home items, and
-              everyday needs.
+              Discover how members are unlocking hidden discount codes on gas, bulk groceries, electronics, and home
+              essentials.
             </p>
             <div className="mt-9 flex items-center justify-center gap-x-5 gap-y-9 flex-wrap">
               <CTAButton large>Apply Now</CTAButton>
               <div className="flex items-center gap-3">
                 <div className="flex -space-x-2">
                   {AVATARS.map((a) => (
-                    <Image
+                    <span
                       key={a.src}
-                      src={a.src || "/placeholder.svg"}
-                      alt={a.alt}
-                      width={72}
-                      height={72}
-                      className="w-9 h-9 rounded-full border-2 border-white/60 object-cover"
-                    />
+                      className="block w-9 h-9 rounded-full border-2 border-white/60 overflow-hidden"
+                      style={{ backgroundColor: BLUE_BRIGHT }}
+                    >
+                      {/* eslint-disable-next-line @next/next/no-img-element -- plain img avoids the image optimizer that broke tiny avatars in production */}
+                      <img
+                        src={a.src}
+                        alt={a.alt}
+                        width={36}
+                        height={36}
+                        className="w-full h-full object-cover text-transparent"
+                      />
+                    </span>
                   ))}
                 </div>
                 <span className="text-white/80 text-sm leading-tight max-w-[200px] text-left">

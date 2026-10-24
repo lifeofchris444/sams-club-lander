@@ -13,7 +13,7 @@ const SITE_URL = "https://www.samsclubdiscounts.com"
 const SITE_NAME = "Sam's Club Discounts"
 const TITLE = "The Sam's Club Discounts They Don't Advertise"
 const DESCRIPTION =
-  "Discover how members are unlocking hidden discount codes on bulk essentials, electronics, home items, and everyday needs. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
+  "Discover how members are unlocking hidden discount codes on gas, bulk groceries, electronics, and home essentials. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -25,11 +25,12 @@ export const metadata: Metadata = {
     "Sam's Club promo code",
     "Sam's Club discounts",
     "Sam's Club deals",
-    "Sam's Club membership rewards",
+    "Sam's Club gas discounts",
+    "Sam's Club member fuel prices",
+    "Sam's Club tires and auto care",
     "bulk grocery deals",
-    "tech and electronics deals",
+    "electronics deals",
     "home and kitchen deals",
-    "household bulk deals",
   ],
   authors: [{ name: SITE_NAME, url: SITE_URL }],
   creator: SITE_NAME,
@@ -59,9 +60,9 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/og-image.png",
-        width: 1024,
-        height: 1024,
-        alt: "Bulk paper towels, canned goods, a snack box, an air fryer, a tablet, earbuds, and bedding floating on a blue background",
+        width: 1408,
+        height: 768,
+        alt: "A gas pump nozzle, a car tire, bulk paper towels, a snack box, canned goods, a tablet, earbuds, and an air fryer on a blue background",
       },
     ],
   },
@@ -92,7 +93,7 @@ export default function RootLayout({
     <html lang="en" className="bg-white">
       <body className={`${inter.variable} font-sans antialiased`}>
         {children}
-        <Analytics />
+        {process.env.NODE_ENV === "production" && <Analytics />}
       </body>
     </html>
   )
