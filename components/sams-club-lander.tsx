@@ -8,6 +8,7 @@ const BLUE = "#0067A0"
 const BLUE_DEEP = "#00385C"
 const BLUE_BRIGHT = "#2A93CE"
 const INK = "#111213"
+const HOLIDAY_RED = "#C8102E"
 
 const STEPS = [
   {
@@ -28,30 +29,30 @@ const STEPS = [
   },
   {
     t: "Receive your discount",
-    d: "Delivered straight to your inbox.",
+    d: "Delivered straight to your inbox in time for Black Friday.",
     icon: "M8 21h8 M12 17v4 M7 4h10v5a5 5 0 01-10 0V4z M7 6H4v1a4 4 0 004 4 M17 6h3v1a4 4 0 01-4 4",
   },
 ]
 
 const CATEGORIES = [
   {
-    t: "Bulk Groceries & Household",
-    d: "Pantry packs, snack boxes, paper goods, and cleaning supplies.",
-    icon: "M4 6h2l2.4 10.5a1 1 0 001 .8h8.6a1 1 0 001-.8L21 9H7 M9 21a1 1 0 100-2 1 1 0 000 2z M17 21a1 1 0 100-2 1 1 0 000 2z",
+    t: "Thanksgiving Dinner & Groceries",
+    d: "Turkeys, sides, pies, and bulk pantry staples for the whole family.",
+    icon: "M3 14.5h18 M4.5 14.5l1.5 4h12l1.5-4 M4.5 14.5c.8-4 4-6.5 7.5-6.5s6.7 2.5 7.5 6.5 M9 11.8l1 1 M14 11.8l-1 1 M12 10.5v1.4",
   },
   {
-    t: "Tech & Electronics",
-    d: "Earbuds, soundbars, and tablets.",
-    icon: "M7 3h10a1 1 0 011 1v16a1 1 0 01-1 1H7a1 1 0 01-1-1V4a1 1 0 011-1z M11 18h2",
+    t: "Black Friday TVs & Tech",
+    d: "Deals on TVs, laptops, tablets, earbuds, and smart home gear.",
+    icon: "M3 5h18v11H3z M8 20h8 M12 16v4",
   },
   {
-    t: "Home & Kitchen",
-    d: "Air fryers, bedding sets, and cookware.",
-    icon: "M4 11l8-7 8 7 M6 9.5V20h12V9.5",
+    t: "Christmas Gifts & Toys",
+    d: "Toys, gift sets, holiday decor, and stocking stuffers for everyone on your list.",
+    icon: "M3 10h18v9a2 2 0 01-2 2H5a2 2 0 01-2-2v-9z M12 10v11 M3 14h18 M12 10c-2.5 0-4-1.2-4-2.8C8 5.5 10 5 12 7c2-2 4-1.5 4 .2 0 1.6-1.5 2.8-4 2.8z",
   },
   {
-    t: "Gas, Tires & Auto Care",
-    d: "Member-priced fuel, tire installs, batteries, and auto essentials.",
+    t: "Holiday Travel Gas & Auto Care",
+    d: "Member-priced fuel, tires, and batteries for every holiday road trip.",
     icon: "M5.4 20.6V5.2a2 2 0 012-2h5.6a2 2 0 012 2v15.4 M3.6 20.6h13.2 M8 7h4.4v3.2H8z M8 13.6h4.4 M15 10.4h2.4a2 2 0 012 2v4.8a1.6 1.6 0 003.2 0v-6.4",
   },
 ]
@@ -211,7 +212,7 @@ export default function SamsClubRewardLander() {
         @keyframes cardShine { 0%, 55% { background-position: 135% 0; } 85%, 100% { background-position: -60% 0; } }
         .icon-bob { animation: iconBob 4.5s ease-in-out infinite; }
         @keyframes iconBob { 0%, 100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-5px) rotate(-5deg); } }
-        .cat-spark { position: absolute; top: 16px; right: 18px; color: #0067A0; animation: sparkTwinkle 3.4s ease-in-out infinite; }
+        .cat-spark { position: absolute; top: 16px; right: 18px; color: #C8102E; animation: sparkTwinkle 3.4s ease-in-out infinite; }
         @keyframes sparkTwinkle { 0%, 100% { transform: scale(.75) rotate(0deg); opacity: .15; } 50% { transform: scale(1.2) rotate(25deg); opacity: .45; } }
 
         .faq-body { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .35s cubic-bezier(.16,1,.3,1); }
@@ -245,14 +246,10 @@ export default function SamsClubRewardLander() {
         <div className="orb w-96 h-96 -top-24 -left-24" style={{ backgroundColor: "#4A93C9" }} />
         <div
           className="orb w-80 h-80 top-1/3 -right-20"
-          style={{ backgroundColor: "#00385C", animationDelay: "-6s" }}
+          style={{ backgroundColor: HOLIDAY_RED, opacity: 0.35, animationDelay: "-6s" }}
         />
         <div className="drifter left-[8%] top-[30%]">
-          <Icon
-            d="M12 3l2.2 4.9L19 9l-4 3.4 1.3 5.1L12 14.8 7.7 17.5 9 12.4 5 9l4.8-1.1z"
-            color="#fff"
-            className="w-8 h-8"
-          />
+          <Icon d="M12 3v18 M4.2 7.5l15.6 9 M4.2 16.5l15.6-9" color="#fff" className="w-8 h-8" />
         </div>
         <div className="drifter right-[10%] top-[18%]" style={{ animationDelay: "-3s" }}>
           <Icon
@@ -262,7 +259,7 @@ export default function SamsClubRewardLander() {
           />
         </div>
         <div className="drifter left-[16%] bottom-[12%]" style={{ animationDelay: "-5s" }}>
-          <Icon d="M6 7h12l1 14H5L6 7z M9 7a3 3 0 016 0" color="#fff" className="w-8 h-8" />
+          <Icon d="M3 12V4a1 1 0 011-1h8l9 9-9 9-9-9z M7.5 7.5h.01" color="#fff" className="w-8 h-8" />
         </div>
 
         <div className="relative mx-auto max-w-3xl px-6 pt-12 pb-20 md:pt-20 md:pb-24 text-center">
@@ -275,8 +272,8 @@ export default function SamsClubRewardLander() {
               {"The Sam's Club Discounts They Don't Advertise"}
             </h1>
             <p className="mt-6 text-lg md:text-xl text-white/85 max-w-xl mx-auto leading-relaxed text-pretty">
-              Discover how members are unlocking hidden discount codes on gas, bulk groceries, electronics, and home
-              essentials.
+              Discover how members are unlocking hidden discount codes on Black Friday tech, Thanksgiving groceries,
+              Christmas gifts, and holiday gas.
             </p>
             <div className="mt-9 flex items-center justify-center gap-x-5 gap-y-9 flex-wrap">
               <CTAButton large>Apply Now</CTAButton>
@@ -341,11 +338,11 @@ export default function SamsClubRewardLander() {
       <section style={{ backgroundColor: "#F7F7F8" }}>
         <div className="mx-auto max-w-6xl px-6 py-16 md:py-20 text-center">
           <div>
-            <div className="text-sm font-semibold tracking-widest uppercase" style={{ color: BLUE }}>
-              Unlock rewards
+            <div className="text-sm font-semibold tracking-widest uppercase" style={{ color: HOLIDAY_RED }}>
+              Holiday savings
             </div>
             <h2 className="mt-3 font-black tracking-tight text-3xl md:text-5xl text-balance">
-              What You Can Do With Your Discount
+              What You Can Do With Your Discount This Holiday Season
             </h2>
           </div>
 
@@ -463,7 +460,7 @@ export default function SamsClubRewardLander() {
         <div className="orb w-96 h-96 -top-24 -left-24" style={{ backgroundColor: "#5FA5D6", opacity: 0.35 }} />
         <div
           className="orb w-80 h-80 -bottom-24 -right-16"
-          style={{ backgroundColor: "#00385C", animationDelay: "-5s" }}
+          style={{ backgroundColor: HOLIDAY_RED, opacity: 0.35, animationDelay: "-5s" }}
         />
 
         <div className="relative mx-auto max-w-4xl px-6 py-20 md:py-28 text-center text-white">
@@ -473,11 +470,11 @@ export default function SamsClubRewardLander() {
               Applications Open
             </span>
             <h2 className="mt-6 font-black tracking-tight text-4xl md:text-6xl leading-[1.05] text-balance">
-              Ready to Start Saving?
+              Ready to Start Saving This Holiday Season?
             </h2>
             <p className="mt-4 text-white/85 text-lg max-w-xl mx-auto leading-relaxed text-pretty">
-              Join thousands of members who have already claimed their discount code. Your savings are just a few clicks
-              away.
+              From Thanksgiving dinner to Black Friday deals and Christmas gifts, join thousands of members who have
+              already claimed their discount code.
             </p>
           </div>
 

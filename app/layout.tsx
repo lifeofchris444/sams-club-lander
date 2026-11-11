@@ -13,7 +13,7 @@ const SITE_URL = "https://www.samsclubdiscounts.com"
 const SITE_NAME = "Sam's Club Discounts"
 const TITLE = "The Sam's Club Discounts They Don't Advertise"
 const DESCRIPTION =
-  "Discover how members are unlocking hidden discount codes on gas, bulk groceries, electronics, and home essentials. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
+  "Discover how members are unlocking hidden discount codes on Black Friday tech, Thanksgiving groceries, Christmas gifts, and holiday gas. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox in time for the holidays."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -24,13 +24,14 @@ export const metadata: Metadata = {
     "Sam's Club discount code",
     "Sam's Club promo code",
     "Sam's Club discounts",
-    "Sam's Club deals",
+    "Sam's Club Black Friday deals",
+    "Sam's Club Thanksgiving groceries",
+    "Sam's Club Christmas gifts",
+    "Sam's Club holiday deals",
     "Sam's Club gas discounts",
-    "Sam's Club member fuel prices",
-    "Sam's Club tires and auto care",
-    "bulk grocery deals",
-    "electronics deals",
-    "home and kitchen deals",
+    "Black Friday TV deals",
+    "Thanksgiving dinner deals",
+    "Christmas shopping discounts",
   ],
   authors: [{ name: SITE_NAME, url: SITE_URL }],
   creator: SITE_NAME,
@@ -50,6 +51,14 @@ export const metadata: Metadata = {
     },
   },
   generator: "v0.app",
+  icons: {
+    icon: [
+      { url: "/icon-light-32x32.png", media: "(prefers-color-scheme: light)" },
+      { url: "/icon-dark-32x32.png", media: "(prefers-color-scheme: dark)" },
+      { url: "/icon.svg", type: "image/svg+xml" },
+    ],
+    apple: "/apple-icon.png",
+  },
   openGraph: {
     type: "website",
     url: SITE_URL,
@@ -62,7 +71,7 @@ export const metadata: Metadata = {
         url: "/og-image.png",
         width: 1408,
         height: 768,
-        alt: "A gas pump nozzle, a car tire, bulk paper towels, a snack box, canned goods, a tablet, earbuds, and an air fryer on a blue background",
+        alt: "A pumpkin pie, a roast turkey, a flat-screen TV, wrapped Christmas gifts, and a gas pump nozzle on a blue background with red ribbon",
       },
     ],
   },
