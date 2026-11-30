@@ -29,19 +29,19 @@ const STEPS = [
   },
   {
     t: "Receive your discount",
-    d: "Delivered straight to your inbox in time for Black Friday.",
+    d: "Delivered straight to your inbox in time for Christmas.",
     icon: "M8 21h8 M12 17v4 M7 4h10v5a5 5 0 01-10 0V4z M7 6H4v1a4 4 0 004 4 M17 6h3v1a4 4 0 01-4 4",
   },
 ]
 
 const CATEGORIES = [
   {
-    t: "Thanksgiving Dinner & Groceries",
-    d: "Turkeys, sides, pies, and bulk pantry staples for the whole family.",
+    t: "Holiday Dinner & Groceries",
+    d: "Roasts, sides, pies, and bulk pantry staples for the whole family.",
     icon: "M3 14.5h18 M4.5 14.5l1.5 4h12l1.5-4 M4.5 14.5c.8-4 4-6.5 7.5-6.5s6.7 2.5 7.5 6.5 M9 11.8l1 1 M14 11.8l-1 1 M12 10.5v1.4",
   },
   {
-    t: "Black Friday TVs & Tech",
+    t: "TVs & Tech",
     d: "Deals on TVs, laptops, tablets, earbuds, and smart home gear.",
     icon: "M3 5h18v11H3z M8 20h8 M12 16v4",
   },
@@ -272,8 +272,8 @@ export default function SamsClubRewardLander() {
               {"The Sam's Club Discounts They Don't Advertise"}
             </h1>
             <p className="mt-6 text-lg md:text-xl text-white/85 max-w-xl mx-auto leading-relaxed text-pretty">
-              Discover how members are unlocking hidden discount codes on Black Friday tech, Thanksgiving groceries,
-              Christmas gifts, and holiday gas.
+              Discover how members are unlocking hidden discount codes on TVs and tech, holiday groceries,
+              Christmas gifts, and gas.
             </p>
             <div className="mt-9 flex items-center justify-center gap-x-5 gap-y-9 flex-wrap">
               <CTAButton large>Apply Now</CTAButton>
@@ -473,7 +473,7 @@ export default function SamsClubRewardLander() {
               Ready to Start Saving This Holiday Season?
             </h2>
             <p className="mt-4 text-white/85 text-lg max-w-xl mx-auto leading-relaxed text-pretty">
-              From Thanksgiving dinner to Black Friday deals and Christmas gifts, join thousands of members who have
+              From holiday dinners to tech deals and Christmas gifts, join thousands of members who have
               already claimed their discount code.
             </p>
           </div>
