@@ -36,7 +36,7 @@ const STEPS = [
 
 const CATEGORIES = [
   {
-    t: "Holiday Dinner & Groceries",
+    t: "Dinner & Groceries",
     d: "Roasts, sides, pies, and bulk pantry staples for the whole family.",
     icon: "M3 14.5h18 M4.5 14.5l1.5 4h12l1.5-4 M4.5 14.5c.8-4 4-6.5 7.5-6.5s6.7 2.5 7.5 6.5 M9 11.8l1 1 M14 11.8l-1 1 M12 10.5v1.4",
   },
@@ -46,13 +46,13 @@ const CATEGORIES = [
     icon: "M3 5h18v11H3z M8 20h8 M12 16v4",
   },
   {
-    t: "Christmas Gifts & Toys",
-    d: "Toys, gift sets, holiday decor, and stocking stuffers for everyone on your list.",
+    t: "Gifts & Toys",
+    d: "Toys, gift sets, decor, and stocking stuffers for everyone on your list.",
     icon: "M3 10h18v9a2 2 0 01-2 2H5a2 2 0 01-2-2v-9z M12 10v11 M3 14h18 M12 10c-2.5 0-4-1.2-4-2.8C8 5.5 10 5 12 7c2-2 4-1.5 4 .2 0 1.6-1.5 2.8-4 2.8z",
   },
   {
-    t: "Holiday Travel Gas & Auto Care",
-    d: "Member-priced fuel, tires, and batteries for every holiday road trip.",
+    t: "Gas & Auto Care",
+    d: "Member-priced fuel, tires, and batteries for every road trip this holiday season.",
     icon: "M5.4 20.6V5.2a2 2 0 012-2h5.6a2 2 0 012 2v15.4 M3.6 20.6h13.2 M8 7h4.4v3.2H8z M8 13.6h4.4 M15 10.4h2.4a2 2 0 012 2v4.8a1.6 1.6 0 003.2 0v-6.4",
   },
 ]
@@ -272,8 +272,8 @@ export default function SamsClubRewardLander() {
               {"The Sam's Club Discounts They Don't Advertise"}
             </h1>
             <p className="mt-6 text-lg md:text-xl text-white/85 max-w-xl mx-auto leading-relaxed text-pretty">
-              Discover how members are unlocking hidden discount codes on TVs and tech, holiday groceries,
-              Christmas gifts, and gas.
+              Discover how members are unlocking hidden discount codes on TVs, tech, groceries, gas, and
+              Christmas gifts this season.
             </p>
             <div className="mt-9 flex items-center justify-center gap-x-5 gap-y-9 flex-wrap">
               <CTAButton large>Apply Now</CTAButton>
@@ -473,7 +473,7 @@ export default function SamsClubRewardLander() {
               Ready to Start Saving This Holiday Season?
             </h2>
             <p className="mt-4 text-white/85 text-lg max-w-xl mx-auto leading-relaxed text-pretty">
-              From holiday dinners to tech deals and Christmas gifts, join thousands of members who have
+              From groceries to tech deals and Christmas gifts, join thousands of members who have
               already claimed their discount code.
             </p>
           </div>

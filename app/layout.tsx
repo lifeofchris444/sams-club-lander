@@ -13,7 +13,7 @@ const SITE_URL = "https://www.samsclubdiscounts.com"
 const SITE_NAME = "Sam's Club Discounts"
 const TITLE = "The Sam's Club Discounts They Don't Advertise"
 const DESCRIPTION =
-  "Discover how members are unlocking hidden discount codes on TVs and tech, holiday groceries, Christmas gifts, and gas. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox in time for the holidays."
+  "Discover how members are unlocking hidden discount codes on TVs, tech, groceries, gas, and Christmas gifts this season. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox in time for the holidays."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -25,12 +25,12 @@ export const metadata: Metadata = {
     "Sam's Club promo code",
     "Sam's Club discounts",
     "Sam's Club tech deals",
-    "Sam's Club holiday groceries",
+    "Sam's Club grocery discounts",
     "Sam's Club Christmas gifts",
     "Sam's Club holiday deals",
     "Sam's Club gas discounts",
     "Sam's Club TV deals",
-    "Holiday dinner deals",
+    "Sam's Club holiday savings",
     "Christmas shopping discounts",
   ],
   authors: [{ name: SITE_NAME, url: SITE_URL }],
