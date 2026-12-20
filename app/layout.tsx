@@ -9,11 +9,11 @@ const inter = Inter({
   variable: "--font-inter",
 })
 
-const SITE_URL = "https://www.samsclubdiscounts.com"
-const SITE_NAME = "Sam's Club Discounts"
-const TITLE = "The Sam's Club Discounts They Don't Advertise"
+const SITE_URL = "https://www.targetdiscounts.com"
+const SITE_NAME = "Sam's Club $500 Gift Card"
+const TITLE = "Follow the steps below to receive your $500 gift card"
 const DESCRIPTION =
-  "Discover how members are unlocking hidden discount codes on TVs, tech, groceries, gas, and Christmas gifts this season. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox in time for the holidays."
+  "Follow the steps below to receive your $500 gift card. Complete each step to qualify. Verification is required before your $500 gift card is issued."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -21,17 +21,19 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   applicationName: SITE_NAME,
   keywords: [
-    "Sam's Club discount code",
+    "Sam's Club $500 gift card",
     "Sam's Club promo code",
-    "Sam's Club discounts",
-    "Sam's Club tech deals",
-    "Sam's Club grocery discounts",
-    "Sam's Club Christmas gifts",
-    "Sam's Club holiday deals",
-    "Sam's Club gas discounts",
-    "Sam's Club TV deals",
+    "Sam's Club $500 gift cards",
+    "Sam's Club deals",
+    "Sam's Club $500 gift card program",
     "Sam's Club holiday savings",
-    "Christmas shopping discounts",
+    "phones",
+    "game consoles",
+    "smart devices",
+    "home essentials",
+    "groceries",
+    "household essentials",
+    "holiday shopping deals",
   ],
   authors: [{ name: SITE_NAME, url: SITE_URL }],
   creator: SITE_NAME,
@@ -51,14 +53,6 @@ export const metadata: Metadata = {
     },
   },
   generator: "v0.app",
-  icons: {
-    icon: [
-      { url: "/icon-light-32x32.png", media: "(prefers-color-scheme: light)" },
-      { url: "/icon-dark-32x32.png", media: "(prefers-color-scheme: dark)" },
-      { url: "/icon.svg", type: "image/svg+xml" },
-    ],
-    apple: "/apple-icon.png",
-  },
   openGraph: {
     type: "website",
     url: SITE_URL,
@@ -69,9 +63,9 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/og-image.png",
-        width: 1408,
-        height: 768,
-        alt: "A pumpkin pie, a roast turkey, a flat-screen TV, wrapped Christmas gifts, and a gas pump nozzle on a blue background with red ribbon",
+        width: 1024,
+        height: 1024,
+        alt: "A flat-screen TV, ornaments, a wrapped gift, and a stocking on a red background",
       },
     ],
   },
@@ -81,16 +75,25 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     images: ["/og-image.png"],
   },
+  icons: {
+    icon: [
+      { url: "/icon-light-32x32.png", media: "(prefers-color-scheme: light)" },
+      { url: "/icon-dark-32x32.png", media: "(prefers-color-scheme: dark)" },
+      { url: "/icon.svg", type: "image/svg+xml" },
+    ],
+    apple: "/apple-icon.png",
+  },
   other: {
     "apple-mobile-web-app-title": SITE_NAME,
   },
 }
 
 export const viewport: Viewport = {
-  themeColor: "#0067A0",
+  themeColor: "#FFFFFF",
   colorScheme: "light",
   width: "device-width",
   initialScale: 1,
+  userScalable: true,
 }
 
 export default function RootLayout({
@@ -99,8 +102,8 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className="bg-white">
-      <body className={`${inter.variable} font-sans antialiased`}>
+    <html lang="en" className={inter.variable} style={{ backgroundColor: "#FFFFFF", colorScheme: "light" }}>
+      <body className="font-sans antialiased" style={{ backgroundColor: "#FFFFFF", color: "#111213" }}>
         {children}
         {process.env.NODE_ENV === "production" && <Analytics />}
       </body>

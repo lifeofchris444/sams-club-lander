@@ -1,9 +1,9 @@
-import SamsClubRewardLander from "@/components/sams-club-lander"
+import TargetRewardLander from "@/components/target-lander"
 
 export default function Home() {
   return (
     <main>
-      <SamsClubRewardLander />
+      <TargetRewardLander />
     </main>
   )
 }
