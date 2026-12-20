@@ -17,7 +17,7 @@ const EVERGREEN = "#1E5B3E"
 
 const STEPS = [
   {
-    t: "Claim my gift card",
+    t: "Click claim my gift card",
     d: "Start your application — it takes seconds.",
     icon: "M9 9l10.5 3.5-4.5 2-2 4.5L9 9z M4 4l1.5 1.5 M4 9h2 M9 4v2",
   },
