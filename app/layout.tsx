@@ -11,7 +11,7 @@ const inter = Inter({
 
 const SITE_URL = "https://www.targetdiscounts.com"
 const SITE_NAME = "Sam's Club $500 Gift Card"
-const TITLE = "Follow the steps below to receive your $500 gift card"
+const TITLE = "Sam's Club Gift Card"
 const DESCRIPTION =
   "Follow the steps below to receive your $500 gift card. Complete each step to qualify. Verification is required before your $500 gift card is issued."
 

@@ -265,8 +265,24 @@ export default function TargetRewardLander() {
       >
         <div className="relative mx-auto max-w-3xl px-6 pt-5 pb-1 md:pt-8 md:pb-2 text-center">
           <div style={{ color: INK }}>
-            <span className="text-xs font-black tracking-[0.14em]" style={{ color: BLUE }}>
-              SAM&apos;S CLUB
+            <span className="inline-flex max-w-full items-center justify-center gap-2.5">
+              <span className="relative grid h-7 w-7 shrink-0 place-items-center">
+                <span
+                  className="absolute inset-[-6px] rounded-full"
+                  style={{ background: "radial-gradient(circle, rgba(0,103,160,0.16) 0%, rgba(0,103,160,0) 68%)" }}
+                  aria-hidden="true"
+                />
+                <img
+                  src="/images/sams-club-mark.svg"
+                  alt=""
+                  width={28}
+                  height={28}
+                  className="relative h-7 w-7"
+                />
+              </span>
+              <span className="text-xs font-black tracking-[0.14em]" style={{ color: BLUE }}>
+                EXCLUSIVE GIFT CARD
+              </span>
             </span>
             <img
               src="/images/sams-club-gift-card.png"
