@@ -10,31 +10,17 @@ const inter = Inter({
 })
 
 const SITE_URL = "https://www.targetdiscounts.com"
-const SITE_NAME = "Sam's Club $500 Gift Card"
-const TITLE = "Sam's Club Gift Card"
+const SITE_NAME = "Sam's Club Discounts"
+const TITLE = "Sam's Club Discounts They Don't Advertise"
 const DESCRIPTION =
-  "Follow the steps below to receive your $500 gift card. Complete each step to qualify. Verification is required before your $500 gift card is issued."
+  "Discover how shoppers are unlocking hidden discounts on phones, tablets, game consoles, home essentials, groceries and more."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: TITLE,
   description: DESCRIPTION,
   applicationName: SITE_NAME,
-  keywords: [
-    "Sam's Club $500 gift card",
-    "Sam's Club promo code",
-    "Sam's Club $500 gift cards",
-    "Sam's Club deals",
-    "Sam's Club $500 gift card program",
-    "Sam's Club holiday savings",
-    "phones",
-    "game consoles",
-    "smart devices",
-    "home essentials",
-    "groceries",
-    "household essentials",
-    "holiday shopping deals",
-  ],
+  keywords: ["Sam's Club discounts", "Sam's Club deals", "Sam's Club discount program", "Sam's Club savings", "phones", "tablets", "game consoles", "home essentials", "trending picks", "groceries", "household essentials", "shopping deals"],
   authors: [{ name: SITE_NAME, url: SITE_URL }],
   creator: SITE_NAME,
   publisher: SITE_NAME,
@@ -60,20 +46,11 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: SITE_NAME,
     locale: "en_US",
-    images: [
-      {
-        url: "/og-image.png",
-        width: 1024,
-        height: 1024,
-        alt: "A flat-screen TV, ornaments, a wrapped gift, and a stocking on a red background",
-      },
-    ],
   },
   twitter: {
-    card: "summary_large_image",
+    card: "summary",
     title: TITLE,
     description: DESCRIPTION,
-    images: ["/og-image.png"],
   },
   icons: {
     icon: [
